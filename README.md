@@ -56,42 +56,42 @@ An end-to-end data science pipeline covering data ingestion, cleaning, explorato
 ### Total Sales by Region
 > North leads all regions at ~$960K in total sales. South is the lowest at ~$820K.
 
-![Total Sales by Region](total_sales_by_region.png)
+![Total Sales by Region](Screenshots/total_sales_by_region.png)
 
 ---
 
 ### Quantity Sold by Product
 > Tablet has the highest quantity sold (~2,580 units). Phone is the lowest (~1,975 units).
 
-![Quantity Sold by Product](quantity_by_product.png)
+![Quantity Sold by Product](Screenshots/quantity_by_product.png)
 
 ---
 
 ### Distribution of Quantity
 > Near-uniform distribution across quantity bins (1–20), with frequency ranging between 130–160 orders per bin.
 
-![Distribution of Quantity](quantity_distribution.png)
+![Distribution of Quantity](Screenshots/quantity_distribution.png)
 
 ---
 
 ### Payment Method Distribution
 > All five payment methods are nearly equally distributed — Online (21.5%), Cash (20.8%), Credit Card (19.9%), Debit Card (19.3%), Gift Card (18.4%).
 
-![Payment Method Distribution](payment_method_pie.png)
+![Payment Method Distribution](Screenshots/payment_method_pie.png)
 
 ---
 
 ### Returned vs Non-Returned Orders
 > 100% of orders in the cleaned dataset are marked as non-returned (label = 0).
 
-![Returned vs Non-Returned Orders](returned_orders_pie.png)
+![Returned vs Non-Returned Orders](Screenshots/returned_orders_pie.png)
 
 ---
 
 ### Discount vs Total Price
 > Discount is applied at 4 discrete levels: 0.00, 0.05, 0.10, 0.15. Total price range is consistent across all discount tiers ($0–$9,800).
 
-![Discount vs Total Price](discount_vs_totalprice.png)
+![Discount vs Total Price](Screenshots/discount_vs_totalprice.png)
 
 ---
 
@@ -106,7 +106,7 @@ An end-to-end data science pipeline covering data ingestion, cleaning, explorato
 ### Actual vs Predicted Total Price
 > Model tracks well at higher price ranges. Variance is higher in the low-price range (0–2000), indicating underfitting at lower values.
 
-![Actual vs Predicted Total Price](actual_vs_predicted.png)
+![Actual vs Predicted Total Price](Screenshots/actual_vs_predicted.png)
 
 ---
 
@@ -136,4 +136,5 @@ Place `Product-Sales-Region.xlsx` in `/content/` if using Colab, or update the p
 
 **Rehan Ishfaq		imchrehan@gmail.com**  
 # DecodeLabs
+# decodelabs_task1_product_sales_region_analysis
 # decodelabs_task1_product_sales_region_analysis
